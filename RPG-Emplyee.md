@@ -1,0 +1,1 @@
+While brainstorming ideas to the theme of 'giving' I stumbled upon the concept of "givining someone the means to do something" which somehow I associated with Fantasy-Adventurer-Guild employees. So the concept was born. The Name just randomly popped up and stuck.
